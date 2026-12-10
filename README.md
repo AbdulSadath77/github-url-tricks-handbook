@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/cover.png" alt="The GitHub URL Tricks Handbook, by Abdul Sadath" width="100%">
+  <img src="cover.png" alt="The GitHub URL Tricks Handbook, by Abdul Sadath" width="100%">
 </p>
 
 # The GitHub URL Tricks Handbook
